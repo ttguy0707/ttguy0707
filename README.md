@@ -22,11 +22,11 @@
 <p>
   <a href="https://github.com/ttguy0707/CyberClaw" title="Open ttguy0707/CyberClaw"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cyberclaw-dark.svg">
-    <img src="./assets/cyberclaw-light.svg" width="100%" height="70" align="absmiddle" alt="CyberClaw · Python — AI agents with auditable tool calls"></picture></a>
+    <img src="./assets/cyberclaw-light.svg" width="100%" height="70" align="absmiddle" alt="CyberClaw · 343 stars · Python — AI agents with auditable tool calls"></picture></a>
   <a href="https://github.com/ttguy0707/codojo" title="Open ttguy0707/codojo"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/codojo-dark.svg">
-    <img src="./assets/codojo-light.svg" width="100%" height="70" align="absmiddle" alt="codojo · JavaScript — An AI tutor for exploring real codebases"></picture></a>
+    <img src="./assets/codojo-light.svg" width="100%" height="70" align="absmiddle" alt="codojo · 77 stars · JavaScript — An AI tutor for exploring real codebases"></picture></a>
   <a href="https://github.com/ttguy0707/IRIS" title="Open ttguy0707/IRIS"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/iris-dark.svg">
-    <img src="./assets/iris-light.svg" width="100%" height="70" align="absmiddle" alt="IRIS · Python — An agent for deep research and report writing"></picture></a>
+    <img src="./assets/iris-light.svg" width="100%" height="70" align="absmiddle" alt="IRIS · 70 stars · Python — An agent for deep research and report writing"></picture></a>
 </p>
