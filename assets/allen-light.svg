@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="166" viewBox="0 0 840 166" role="img" aria-labelledby="title">
+  <title id="title">Allen. Exploring machine intelligence.</title>
+  <style>
+    @keyframes drift {
+      0%, 100% { transform: rotate(-5deg) scaleY(.84); }
+      50% { transform: rotate(5deg) scaleY(1.04); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      use { animation: drift 10s ease-in-out infinite; }
+    }
+    #still:target use { animation: none; }
+    @media (max-width: 560px) {
+      #signature { transform: translate(0px, 19px) scale(1.18); }
+      #caption { font-size: 27px; }
+    }
+  </style>
+  <defs>
+    <path id="loop" d="M0 0 C-50 -50 -98 -67 -110 -6 C-122 55 -53 -15 0 0 C53 15 122 -55 110 6 C98 67 50 50 0 0Z"/>
+  </defs>
+  <g id="signature" transform="translate(0 33)" fill="#101114">
+    <!-- Geometric wordmark -->
+    <path fill-rule="evenodd" d="M0 49 18 1H32L50 49H37L34 40H16L13 49ZM19 30H31L25 12Z"/>
+    <path d="M52 1H64V49H52ZM69 1H81V49H69Z"/>
+    <path fill-rule="evenodd" d="M123 34H97Q98 41 105 41Q110 41 112 38H123Q119 50 105 50C92 50 85 42 85 31S92 12 104 12C117 12 124 21 123 34ZM97 27H112Q111 21 104 21Q98 21 97 27Z"/>
+    <path d="M127 49V13H138V18Q142 12 150 12Q163 12 163 26V49H151V29Q151 22 145 22Q139 22 139 30V49Z"/>
+    <path fill="#fa421e" d="M170 38H181V49H170Z"/>
+    <text id="caption" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" letter-spacing="-.45" fill="#25292e">Exploring machine intelligence.</text>
+  </g>
+  <g id="still" transform="translate(691 83) rotate(4)" fill="none" stroke="#101114" stroke-width="0.85">
+      <g transform="rotate(-16)"><use xlink:href="#loop" style="animation-delay: -0.00s"/></g>
+      <g transform="rotate(-14)"><use xlink:href="#loop" style="animation-delay: -0.38s"/></g>
+      <g transform="rotate(-12)"><use xlink:href="#loop" style="animation-delay: -0.76s"/></g>
+      <g transform="rotate(-10)"><use xlink:href="#loop" style="animation-delay: -1.14s"/></g>
+      <g transform="rotate(-8)"><use xlink:href="#loop" style="animation-delay: -1.52s"/></g>
+      <g transform="rotate(-6)"><use xlink:href="#loop" style="animation-delay: -1.90s"/></g>
+      <g transform="rotate(-4)"><use xlink:href="#loop" style="animation-delay: -2.28s"/></g>
+      <g transform="rotate(-2)"><use xlink:href="#loop" style="animation-delay: -2.66s"/></g>
+      <g transform="rotate(0)"><use xlink:href="#loop" style="animation-delay: -3.04s"/></g>
+      <g transform="rotate(2)"><use xlink:href="#loop" style="animation-delay: -3.42s"/></g>
+      <g transform="rotate(4)"><use xlink:href="#loop" style="animation-delay: -3.80s"/></g>
+      <g transform="rotate(6)"><use xlink:href="#loop" style="animation-delay: -4.18s"/></g>
+      <g transform="rotate(8)"><use xlink:href="#loop" style="animation-delay: -4.56s"/></g>
+      <g transform="rotate(10)"><use xlink:href="#loop" style="animation-delay: -4.94s"/></g>
+      <g transform="rotate(12)"><use xlink:href="#loop" style="animation-delay: -5.32s"/></g>
+      <g transform="rotate(14)"><use xlink:href="#loop" style="animation-delay: -5.70s"/></g>
+      <g transform="rotate(16)"><use xlink:href="#loop" style="animation-delay: -6.08s"/></g>
+  </g>
+</svg>
