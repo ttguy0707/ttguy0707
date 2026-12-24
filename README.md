@@ -6,7 +6,19 @@
   <img src="./assets/allen-light.svg" width="100%" alt="Allen. Exploring machine intelligence.">
 </picture>
 
-[Gmail](mailto:allen.wtyummy@gmail.com) &nbsp; · &nbsp; [RedNote](https://www.xiaohongshu.com/user/profile/69d4a97b0000000033026c02) &nbsp; · &nbsp; [Zhihu](https://www.zhihu.com/people/e-gun-62-91)
+<p>
+  <a href="mailto:allen.wtyummy@gmail.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gmail-dark.svg">
+    <img src="./assets/gmail-light.svg" width="23" height="18" align="center" alt=""></picture>Gmail</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.xiaohongshu.com/user/profile/69d4a97b0000000033026c02"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/rednote-dark.svg">
+    <img src="./assets/rednote-light.svg" width="23" height="18" align="center" alt=""></picture>RedNote</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.zhihu.com/people/e-gun-62-91"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/zhihu-dark.svg">
+    <img src="./assets/zhihu-light.svg" width="23" height="18" align="center" alt=""></picture>Zhihu</a>
+</p>
 
 <img src="./assets/rule.svg" width="100%" height="1" alt="">
 
