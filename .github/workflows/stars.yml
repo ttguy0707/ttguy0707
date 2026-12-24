@@ -30,7 +30,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - name: Publish changed counts
         run: |
-          git add README.md assets/{cyberclaw,codojo,iris}-{light,dark}.svg
+          git add -A -- README.md assets/repos/
           if git diff --cached --quiet; then
             echo 'Star counts are already up to date.'
             exit 0

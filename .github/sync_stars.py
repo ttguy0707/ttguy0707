@@ -30,22 +30,36 @@ def replace_count(text, pattern, count):
 
 def update(counts, root=ROOT):
     readme = root / "README.md"
-    files = {readme: readme.read_text(encoding="utf-8")}
+    markdown = readme.read_text(encoding="utf-8")
+    pending = []
     for name, count in counts.items():
         print(f"{name}: {count} stars")
-        files[readme] = replace_count(
-            files[readme], rf'(alt="{re.escape(name)} · )[0-9,]+( stars · )', count
+        markdown = replace_count(
+            markdown, rf'(alt="{re.escape(name)} · )[0-9,]+( stars · )', count
         )
         for theme in ("light", "dark"):
-            path = root / "assets" / f"{name.lower()}-{theme}.svg"
-            files[path] = replace_count(
-                path.read_text(encoding="utf-8"),
-                r'(<text id="star-count"[^>]*>)[0-9,]+(</text>)', count
+            # Use a new URL when the count changes, including on GitHub's image CDN.
+            prefix = f"assets/repos/{name.lower()}-{theme}-"
+            matches = re.findall(re.escape(prefix) + r"[0-9]+\.svg", markdown)
+            if len(matches) != 1:
+                raise ValueError(f"Expected one image for {name} ({theme})")
+            old = matches[0]
+            new = f"{prefix}{count}.svg"
+            original = (root / old).read_text(encoding="utf-8")
+            updated = replace_count(
+                original, r'(<text id="star-count"[^>]*>)[0-9,]+(</text>)', count
             )
-    # Validate all markers and responses before writing any files.
-    for path, content in files.items():
-        if content != path.read_text(encoding="utf-8"):
-            path.write_text(content, encoding="utf-8")
+            if old != new or original != updated:
+                pending.append((root / old, root / new, updated))
+                markdown = markdown.replace(old, new)
+
+    # Validate all responses, filenames and markers before replacing any files.
+    for old, new, content in pending:
+        new.write_text(content, encoding="utf-8")
+        if old != new:
+            old.unlink()
+    if markdown != readme.read_text(encoding="utf-8"):
+        readme.write_text(markdown, encoding="utf-8")
 
 
 if __name__ == "__main__":
