@@ -1,5 +1,5 @@
 <svg id="still" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="166" viewBox="0 0 840 166" role="img" aria-labelledby="title">
-  <title id="title">Allen. Exploring machine intelligence.</title>
+  <title id="title">Allen. Exploring AI</title>
   <style>
     @keyframes drift {
       0%, 100% { transform: rotate(-5deg) scaleY(.84); }
@@ -29,7 +29,7 @@
     <path fill-rule="evenodd" d="M123 34H97Q98 41 105 41Q110 41 112 38H123Q119 50 105 50C92 50 85 42 85 31S92 12 104 12C117 12 124 21 123 34ZM97 27H112Q111 21 104 21Q98 21 97 27Z"/>
     <path d="M127 49V13H138V18Q142 12 150 12Q163 12 163 26V49H151V29Q151 22 145 22Q139 22 139 30V49Z"/>
     <path fill="#fa421e" d="M170 38H181V49H170Z"/>
-    <text id="caption" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" letter-spacing="-.45" fill="#25292e">Exploring machine intelligence.</text>
+    <text id="caption" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" letter-spacing="-.45" fill="#25292e">Exploring AI</text>
   </g>
   <g id="curve" transform="translate(691 83) rotate(4)" fill="none" stroke="#101114" stroke-width="0.85">
       <g transform="rotate(-16)"><use xlink:href="#loop" style="animation-delay: -0.00s"/></g>
