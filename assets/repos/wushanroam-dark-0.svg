@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="70" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#a4afbc">
+  <title>五山漫游 · Godot — 华南理工大学五山校区漫游游戏，附 Blender 建模源文件</title>
+  <style>
+    .compact { display: none; }
+    @media (max-width: 650px) {
+      .wide, .arrow { display: none; }
+      .compact { display: inline; }
+      .language, .stars { transform: translate(48px, -10px); }
+    }
+    @media (max-width: 390px) { .visibility { display: none; } }
+    @media (max-width: 345px) { .language { display: none; } }
+  </style>
+  <rect x=".5" width="100%" style="width:calc(100% - 1px)" y="-12" height="81.5" rx="8" stroke="#3d444d" stroke-width="1" fill="none"/>
+
+  <g transform="translate(16 16)" stroke="#a4afbc" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 14V4A2.5 2.5 0 0 1 4.5 1.5H15V16H12M2 14A2 2 0 0 1 4 12H15M2 14Q2 16 4 16"/>
+    <path stroke="none" fill="#a4afbc" d="M6 14h4v5l-2-1.5L6 19Z"/>
+  </g>
+  <text x="44" y="30" textLength="64" lengthAdjust="spacingAndGlyphs" font-size="16" font-weight="600" fill="#f0f6fc">五山漫游</text>
+  <g class="visibility" transform="translate(118 14)">
+    <rect x=".5" y=".5" width="49" height="20" rx="10" fill="none" stroke="#3d444d"/>
+    <text x="25" y="14.5" font-size="11.5" font-weight="500" text-anchor="middle">公开</text>
+  </g>
+  <text class="wide" x="44" y="53" font-size="14">华南理工大学五山校区漫游游戏，附 Blender 建模源文件</text>
+  <text class="compact" x="44" y="53" font-size="13">校园漫游游戏 · Blender 模型</text>
+  <g class="language">
+    <circle cx="100%" cy="35" transform="translate(-206)" r="5" fill="#478cbf" stroke="#808994" stroke-opacity=".25"/>
+    <text x="100%" dx="-194" y="39.5" font-size="13">Godot</text>
+  </g>
+  <g class="stars">
+    <svg x="100%" overflow="visible">
+      <path transform="translate(-108 27)" d="M8 1 10.15 5.55 15 6.25 11.5 9.75 12.35 14.65 8 12.3 3.65 14.65 4.5 9.75 1 6.25 5.85 5.55Z" fill="none" stroke="#a4afbc" stroke-width="1.3" stroke-linejoin="round"/>
+    </svg>
+    <text id="star-count" x="100%" dx="-87" y="39.5" font-size="13">0</text>
+  </g>
+  <svg x="100%" overflow="visible"><path class="arrow" transform="translate(-26 30)" d="M0 0l5 5-5 5" stroke="#a4afbc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+</svg>

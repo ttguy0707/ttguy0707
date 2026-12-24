@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
-REPOSITORIES = ("CyberClaw", "codojo", "IRIS")
+REPOSITORIES = ("wushanroam", "CyberClaw", "codojo", "IRIS")
 
 
 def stars(name):
@@ -34,8 +34,9 @@ def update(counts, root=ROOT):
     pending = []
     for name, count in counts.items():
         print(f"{name}: {count} stars")
+        label, unit = ("五山漫游", "颗星") if name == "wushanroam" else (name, "stars")
         markdown = replace_count(
-            markdown, rf'(alt="{re.escape(name)} · )[0-9,]+( stars · )', count
+            markdown, rf'(alt="{re.escape(label)} · )[0-9,]+( {unit} · )', count
         )
         for theme in ("light", "dark"):
             # Use a new URL when the count changes, including on GitHub's image CDN.
