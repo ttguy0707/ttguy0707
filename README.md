@@ -17,22 +17,16 @@
     <img src="./assets/zhihu-light.svg" width="79" height="32" align="absmiddle" alt="Zhihu" title="View Allen on Zhihu"></picture></a>
 </p>
 
-<img src="./assets/rule.svg" width="100%" height="1" alt="">
+**Selected repositories**
 
 <p>
   <a href="https://github.com/ttguy0707/CyberClaw" title="Open ttguy0707/CyberClaw"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cyberclaw-dark.svg">
-    <img src="./assets/cyberclaw-light.svg" width="121" height="24" align="absmiddle" alt="CyberClaw" title="Open ttguy0707/CyberClaw"></picture></a> Auditable AI agents
-</p>
-
-<p>
+    <img src="./assets/cyberclaw-light.svg" width="100%" height="70" align="absmiddle" alt="CyberClaw · Python — AI agents with auditable tool calls"></picture></a>
   <a href="https://github.com/ttguy0707/codojo" title="Open ttguy0707/codojo"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/codojo-dark.svg">
-    <img src="./assets/codojo-light.svg" width="121" height="24" align="absmiddle" alt="codojo" title="Open ttguy0707/codojo"></picture></a> AI coding tutor
-</p>
-
-<p>
+    <img src="./assets/codojo-light.svg" width="100%" height="70" align="absmiddle" alt="codojo · JavaScript — An AI tutor for exploring real codebases"></picture></a>
   <a href="https://github.com/ttguy0707/IRIS" title="Open ttguy0707/IRIS"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/iris-dark.svg">
-    <img src="./assets/iris-light.svg" width="121" height="24" align="absmiddle" alt="IRIS" title="Open ttguy0707/IRIS"></picture></a> Deep research agent
+    <img src="./assets/iris-light.svg" width="100%" height="70" align="absmiddle" alt="IRIS · Python — An agent for deep research and report writing"></picture></a>
 </p>
