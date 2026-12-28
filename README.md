@@ -21,8 +21,8 @@
 
 <p>
   <a href="https://github.com/ttguy0707/wushanroam" title="查看五山漫游游戏与 Blender 建模源文件"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/repos/wushanroam-dark-1.svg">
-    <img src="./assets/repos/wushanroam-light-1.svg" width="100%" height="70" align="absmiddle" alt="五山漫游 · 1 颗星 · 华南理工大学五山校区漫游游戏，附 Blender 建模源文件"></picture></a>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repos/wushanroam-dark-2.svg">
+    <img src="./assets/repos/wushanroam-light-2.svg" width="100%" height="70" align="absmiddle" alt="五山漫游 · 2 颗星 · 华南理工大学五山校区漫游游戏，附 Blender 建模源文件"></picture></a>
   <a href="https://github.com/ttguy0707/CyberClaw" title="Open ttguy0707/CyberClaw"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/repos/cyberclaw-dark-343.svg">
     <img src="./assets/repos/cyberclaw-light-343.svg" width="100%" height="70" align="absmiddle" alt="CyberClaw · 343 stars · Python — AI agents with auditable tool calls"></picture></a>
